@@ -4,9 +4,7 @@ node_modules/
 .pnp.js
 
 # Environment variables and secrets
-/Users/nirajpandey/Desktop/diet /hello/SMART-RECIPE-APP/server/.env
 .env
-server/.env
 .env.local
 .env.development
 .env.test
@@ -15,12 +13,27 @@ server/.env
 .env.test.local
 .env.production.local
 *.env
+!*.env.example
 config.js
 config.json
 secrets.json
 credentials.json
 private.key
 *.pem
+
+# Server environment files
+server/.env
+server/.env.local
+server/.env.development
+server/.env.test
+server/.env.production
+
+# Client environment files
+client/.env
+client/.env.local
+client/.env.development
+client/.env.test
+client/.env.production
 
 # API Keys and Tokens
 **/config/keys.js
